@@ -30,7 +30,11 @@ Maintained by Claude. Items need Jared or someone with account access. Claude em
 
 23. **Check whether the Google/Yelp profile photos are renders.** A new Yelp 1★ says "all of their photos are AI." If any listing photos are AI renders or stock, replace them with real job photos (before/after, crew, town). Reviewers and AI models both flag it.
 
+25. **If GGP really holds PHTA / NESPA memberships** (an AI summary read this off the HomeAdvisor profile), claim the nespapool.org Member Locator listing; it is cited every week in the gunite query. If the memberships are not real, remove the claim from HomeAdvisor.
+26. **Decide who is publicly "the owner."** BBB says Ben Ninio; reviews and AI summaries say Iziah. Pick one public-facing name for listings and bios.
+
 ## Done
+- 2026-12-07 Monday email sent; weekly AI check 0.0% (first zero)
 - 2026-11-30 Jared's insider Google review removed (count 49 → 48); Monday email sent
 - 2026-11-23 Monday email sent; weekly AI check 7.1% (flat); /contact/ links replaced with cost-calculator; no-prices rule recorded
 - 2026-11-18 Owner replies posted to the three unanswered 5★ Google reviews
