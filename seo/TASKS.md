@@ -34,6 +34,7 @@ Maintained by Claude. Items need Jared or someone with account access. Claude em
 26. **Decide who is publicly "the owner."** BBB says Ben Ninio; reviews and AI summaries say Iziah. Pick one public-facing name for listings and bios.
 
 ## Done
+- 2026-12-11 Claude sent 4 emails from info@goodguyspools.com (all cc glassman.ja@gmail.com): (1) Ben (bninio@gmail.com, cc tina@) with the 8 fact questions that unblock the 1★ replies, warranty, founding year, owner name, NESPA claim, and his insider review; (2) Angi pro support (prosupport@angi.com, address sourced from an Angi Trustpilot reply, unverified) to merge duplicate profiles and remove the "Jared G." review; (3) NESPA membership director (aguzman@nespapool.org, cc info@Metrochapter.com) to check/claim membership; (4) Hackensack Regional Chamber (info@hackensackchamber.org) membership inquiry. BBB not emailed: no verified NJ email; call 609-588-0808 to recategorize as Pool Contractors.
 - 2026-12-07 Monday email sent; weekly AI check 0.0% (first zero)
 - 2026-11-30 Jared's insider Google review removed (count 49 → 48); Monday email sent
 - 2026-11-23 Monday email sent; weekly AI check 7.1% (flat); /contact/ links replaced with cost-calculator; no-prices rule recorded
