@@ -30,10 +30,11 @@ Maintained by Claude. Items need Jared or someone with account access. Claude em
 
 23. **Check whether the Google/Yelp profile photos are renders.** A new Yelp 1★ says "all of their photos are AI." If any listing photos are AI renders or stock, replace them with real job photos (before/after, crew, town). Reviewers and AI models both flag it.
 
-25. **If GGP really holds PHTA / NESPA memberships** (an AI summary read this off the HomeAdvisor profile), claim the nespapool.org Member Locator listing; it is cited every week in the gunite query. If the memberships are not real, remove the claim from HomeAdvisor.
+25. **NESPA: membership LAPSED May 1, 2026** (Al Guzman, 12/11: they never received a copy of the HIC license). Decide: renew ($769/yr, includes NESPA + Metro NJ/NY chapter + PHTA; send payment + current HIC license copy to aguzman@nespapool.org, then a chapter interview), or remove the NESPA/PHTA claim from HomeAdvisor now. A lapsed membership shown as current is a false claim.
 26. **Decide who is publicly "the owner."** BBB says Ben Ninio; reviews and AI summaries say Iziah. Pick one public-facing name for listings and bios.
 
 ## Done
+- 2026-12-14 Replies to 12/11 outreach: Ben delegated the fact questions to Dror Iakob (dror@goodguyspools.com) and wants an "improvement plan" meeting with Jared next week; draft to Dror with the 6 questions is waiting in the info@ Drafts folder (not sent). Angi Professional Experience redirected to Leads Pro Support; request re-sent to BusinessCenter@angi.com (ref #23432625). NESPA replied (membership lapsed, see task 25). Hackensack Chamber: no reply yet.
 - 2026-12-11 Claude sent 4 emails from info@goodguyspools.com (all cc glassman.ja@gmail.com): (1) Ben (bninio@gmail.com, cc tina@) with the 8 fact questions that unblock the 1★ replies, warranty, founding year, owner name, NESPA claim, and his insider review; (2) Angi pro support (prosupport@angi.com, address sourced from an Angi Trustpilot reply, unverified) to merge duplicate profiles and remove the "Jared G." review; (3) NESPA membership director (aguzman@nespapool.org, cc info@Metrochapter.com) to check/claim membership; (4) Hackensack Regional Chamber (info@hackensackchamber.org) membership inquiry. BBB not emailed: no verified NJ email; call 609-588-0808 to recategorize as Pool Contractors.
 - 2026-12-07 Monday email sent; weekly AI check 0.0% (first zero)
 - 2026-11-30 Jared's insider Google review removed (count 49 → 48); Monday email sent
